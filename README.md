@@ -22,36 +22,36 @@ This repository tracks the latest research in this rapidly evolving field.
 ## Browse Papers by Category
 
 ###  By Research Topic
-- [AI Scientist](paper_by_topic/paper_ai_scientist.md) (53 papers)
+- [AI Scientist](paper_by_topic/paper_ai_scientist.md) (54 papers)
 - [Data Analysis](paper_by_topic/paper_data_analysis.md) (5 papers)
 - [Hypothesis Generation](paper_by_topic/paper_hypothesis_generation.md) (39 papers)
 - [Literature Review](paper_by_topic/paper_literature_review.md) (6 papers)
 - [Machine Learning](paper_by_topic/paper_machine_learning.md) (15 papers)
 - [Misc](paper_by_topic/paper_misc.md) (50 papers)
-- [Multi-Agent](paper_by_topic/paper_multi_agent.md) (14 papers)
+- [Multi-Agent](paper_by_topic/paper_multi_agent.md) (15 papers)
 - [Scientific Discovery](paper_by_topic/paper_scientific_discovery.md) (46 papers)
 
 ###  By Keywords
-- [Agent](paper_by_key/paper_agent.md) (140 papers)
-- [Automation](paper_by_key/paper_automation.md) (141 papers)
-- [Benchmark](paper_by_key/paper_benchmark.md) (148 papers)
-- [Dataset](paper_by_key/paper_dataset.md) (47 papers)
+- [Agent](paper_by_key/paper_agent.md) (142 papers)
+- [Automation](paper_by_key/paper_automation.md) (142 papers)
+- [Benchmark](paper_by_key/paper_benchmark.md) (149 papers)
+- [Dataset](paper_by_key/paper_dataset.md) (48 papers)
 - [Discovery](paper_by_key/paper_discovery.md) (97 papers)
-- [Experiment](paper_by_key/paper_experiment.md) (86 papers)
+- [Experiment](paper_by_key/paper_experiment.md) (87 papers)
 - [Framework](paper_by_key/paper_framework.md) (184 papers)
 - [Hypothesis](paper_by_key/paper_hypothesis.md) (63 papers)
-- [Llm](paper_by_key/paper_llm.md) (155 papers)
-- [Multi-Agent](paper_by_key/paper_multi_agent.md) (25 papers)
+- [Llm](paper_by_key/paper_llm.md) (157 papers)
+- [Multi-Agent](paper_by_key/paper_multi_agent.md) (26 papers)
 - [Reasoning](paper_by_key/paper_reasoning.md) (72 papers)
 - [Survey](paper_by_key/paper_survey.md) (46 papers)
 
 ###  By Top Authors
-- [Youran Sun](paper_by_author/paper_youran_sun.md) (5 papers)
+- [Youran Sun](paper_by_author/paper_youran_sun.md) (6 papers)
+- [Xingyu Ren](paper_by_author/paper_xingyu_ren.md) (5 papers)
 - [Bhavana Dalvi Mishra](paper_by_author/paper_bhavana_dalvi_mishra.md) (5 papers)
 - [Zonglin Yang](paper_by_author/paper_zonglin_yang.md) (5 papers)
-- [Xingyu Ren](paper_by_author/paper_xingyu_ren.md) (4 papers)
 - [Chugang Yi](paper_by_author/paper_chugang_yi.md) (4 papers)
-- [Kejia Zhang](paper_by_author/paper_kejia_zhang.md) (3 papers)
+- [Kejia Zhang](paper_by_author/paper_kejia_zhang.md) (4 papers)
 - [Haizhao Yang](paper_by_author/paper_haizhao_yang.md) (3 papers)
 - [Shuo Ren](paper_by_author/paper_shuo_ren.md) (3 papers)
 - [Jiajun Zhang](paper_by_author/paper_jiajun_zhang.md) (3 papers)
@@ -598,6 +598,14 @@ This repository tracks the latest research in this rapidly evolving field.
     - 💻 Topic: [AI Scientist]
     - 🔑 Key: [llm], [agent], [framework], [benchmark], [dataset], [hypothesis], [reasoning]
     - 📖 TLDR: AI Scientist agents are often evaluated as if capability were mainly a function of model quality, prompting, or reasoning scaffolds. We test a different hypothesis in drug-asset valuation: for knowledge-intensive scientific decisions, the limiting factor is often the evidence substrate the agent can access. We run a controlled three-arm ablation on a production valuation agent: A is a plain web-only LLM analyst, B adds public structured tools plus a 14-dimension valuation playbook, verifier, objectivity policy and red-team, and C adds the proprietary Noah AI corpus of curated pipeline, trial and deal intelligence. Across a 13-asset stratified benchmark, B improves calibration and audit discipline: tier-in-range accuracy rises from 0.80 to 0.89 and objectivity from 3.16 to 3.30. But B does not remove the factual ceiling. Under capability-superset accounting, A and B recover only 0.25 and 0.38 of the curated gold competitive record, while C recovers 0.96; on the curated long-tail subset, C reaches 0.93 vs. 0.26/0.30. Raw blind-panel decision quality is similar for A and B (7.01 vs. 6.96), so we introduce completeness-aware decision utility: informed decision-quality = decision-quality x gold-coverage. On this metric, C reaches 7.43 vs. 1.76/2.57 for A/B. Even a perfect non-proprietary-data report would be capped at 3.83 by B's coverage. The result is not that reasoning scaffolds are unimportant; they improve calibration and discipline. Rather, proprietary evidence sets the upper bound of what the AI Scientist can know and therefore decide.
+- [PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://arxiv.org/abs/2606.08878)
+    - Youran Sun, Xingyu Ren, Kejia Zhang, Xinpeng Liu, Jiaxuan Guo
+    - 🏛️ Institutions: University of Maryland, The Chinese University of Hong Kong, Stanford University
+    - 📅 Date: June 07, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Multi-Agent]
+    - 🔑 Key: [llm], [agent], [benchmark], [dataset], [multi-agent]
+    - 📖 TLDR: Real-world LLM applications are moving beyond single-agent workflows toward orchestrated multi-agent systems, yet current models still struggle to determine what each sub-agent needs to know. To measure this, we introduce PerspectiveGap, a benchmark for evaluating LLMs' ability to compose orchestration prompts for multi-agent systems. PerspectiveGap contains 110 scenarios, each evaluated through two distractor-mixed task formats: role-fragment assignment and free-form prompt writing. These scenarios are organized into 10 topologies, which are distilled from the authors' real-world engineering practice and framed by the Prompt Economy principle: building loop-centered orchestrations that maximize utility with minimal role and engineering overhead. In experiments with 33 commercial models from 10 companies, GPT-5.5 substantially outperforms all competitors, whereas Opus 4.8 shows a notable weakness in orchestration prompting despite its strong coding performance. Nevertheless, PerspectiveGap remains challenging: the evaluated models achieve an average combined pass rate of only 17.2% (GPT-5.5 62.0%) and an average overall leakage rate of 217.9% (a per-scenario information leak-event count, not a proportion; GPT-5.5 49.1%). These findings suggest that multi-agent orchestration prompting is a distinct and under-evaluated capability, and PerspectiveGap provides a foundation for measuring and improving it systematically.
 - [SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?](http://arxiv.org/abs/2605.30329v1)
     - Sy-Tuyen Ho, Minghui Liu, Huy Nghiem, Furong Huang
     - 📅 Date: May 28, 2026
@@ -906,6 +914,13 @@ This repository tracks the latest research in this rapidly evolving field.
     - 💻 Topic: [Scientific Discovery]
     - 🔑 Key: [llm], [agent], [automation], [framework], [benchmark], [discovery], [reasoning]
     - 📖 TLDR: Reliable multi-image geological reasoning is essential for automating expert tasks in remote-sensing mineral exploration, yet remains challenging for multimodal large language models (MLLMs) due to the need for locating target areas, accurate cross-image referencing, and consistency over long reasoning chains. We propose STA-CoT, a Structured Target-centric Agentic Chain-of-Thought framework that orchestrates planning, execution, and verification agents to decompose, ground, and iteratively refine reasoning steps over geological and hyperspectral image sets. By aligning each reasoning step to specific image target areas and enforcing consistency through agentic verification and majority voting, STA-CoT robustly mitigates tool errors, long-chain inconsistencies, and error propagation. We rigorously evaluate STA-CoT on MineBench, a dedicated benchmark for multi-image mineral exploration, demonstrating substantial improvements over existing multimodal chain-of-thought and agentic baselines. Our results establish STA-CoT as a reliable and robust solution for consistent multi-image geological reasoning, advancing automated scientific discovery in mineral exploration.
+- [The AutoResearch Moment: From Experimenter to Research Director](https://doi.org/10.20944/preprints202603.1329.v1)
+    - Chaoyue He, Xin Zhou, Di Wang, Hong Xu, Wei Liu, Chunyan Miao
+    - 📅 Date: March 17, 2026
+    - 📑 Publisher: Preprints.org
+    - 💻 Topic: [AI Scientist]
+    - 🔑 Key: [llm], [agent], [automation], [experiment]
+    - 📖 TLDR: Automated research has just crossed a threshold, becoming increasingly visible through public-facing instruments like AUTORESEARCH https://github.com/karpathy/autoresearch. In this position paper, we use this system to highlight a broader methodological shift: the human role is moving from experimenter to research director. As agents cheaply generate and execute experimental branches, the primary unit of scientific accountability shifts from a successful run to an admissible claim—a concept we call the claim-governance thesis. NLP makes this shift especially apparent due to its dynamic evaluation, contamination risks, and normative trade-offs. Because current agents excel at short-horizon search but lack long-horizon evidential discipline, a traditional paper and final checkpoint no longer sufficiently convey the scientific object. We therefore propose a research-director bundle—comprising an objective sheet, program boundaries, discovery trace, verification ledger, provenance bundle, and role map—as a practical minimum artifact set for evaluating automated research.
 - [UIS-Digger: Towards Comprehensive Research Agent Systems for Real-world Unindexed Information Seeking](http://arxiv.org/abs/2603.08117v3)
     - Chang Liu, Chuqiao Kuang, Tianyi Zhuang, Yuxin Cheng, Huichi Zhou, Xiaoguang Li, et al.
     - 📅 Date: March 09, 2026

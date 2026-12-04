@@ -1,7 +1,14 @@
 # Machine Learning Papers
 
-Total: 15 papers
+Total: 16 papers
 
+- [ABRAgent: An Autonomous Battery Research Agent for Evidence-Grounded Design and Physics-Guided Evaluation](http://arxiv.org/abs/2612.05305v1)
+    - Yingying Wu, Kaiquan Hu, Bingyu Cao, Zishan Zhao, Changyi Ma, Xuan Song
+    - 📅 Date: December 03, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Machine Learning]
+    - 🔑 Key: [agent], [automation], [framework], [benchmark], [experiment], [hypothesis], [survey]
+    - 📖 TLDR: Battery design depends on combining material properties, electrode and electrolyte selections, and cell-level constraints that are rarely reported under the same testing conditions. Here we introduce the Autonomous Battery Research Agent (ABRAgent), a workflow that extracts structured literature records, retrieves relevant evidence, drafts and audits cell-level proposals, and pairs each design rationale with the experiments still needed to test it. We demonstrate the knowledge-preparation pipeline on an archive of 242 bibliographic entries. In a high-energy lithium-metal design task, independent review caught evidence imported from mismatched chemistries and removed an unsupported specific-energy claim, while keeping the proposed cell configuration and its unresolved cycling question intact. For discharge evaluation, a dual-electrode single-particle-model physics-informed neural network (SPM-PINN) runs on a registered graphite-silicon/NMC811 parameterization. Across three particle radii at 1C, the surrogate agrees with a finite-volume reference to within 32.9 to 88.7 mV in root-mean-square voltage and 1.85 to 6.11% in converted cell specific energy. Finally, five archived tasks, including a cobalt-free Li-rich cathode study, show how material hypotheses are structured into controlled experimental plans. Together, these results show how traceable proposals and independent review can support battery design while keeping the boundaries of physical models, literature evidence, and planned tests explicit.
 - [MMPostTrainBench: Benchmarking Autonomous Research for Multimodal Post-Training](http://arxiv.org/abs/2610.05398v1)
     - Yuxin Liu, Yuxuan Wang, Zhenxin Lei, Lingchen Meng, Yuchong Sun, Junming Lin, et al.
     - 📅 Date: October 04, 2026

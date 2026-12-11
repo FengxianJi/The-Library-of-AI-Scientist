@@ -1,7 +1,14 @@
 # Experiment Papers
 
-Total: 88 papers
+Total: 89 papers
 
+- [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)
+    - Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi, Boris Shigida, et al.
+    - 📅 Date: December 09, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Multi-Agent]
+    - 🔑 Key: [llm], [agent], [automation], [framework], [discovery], [experiment], [multi-agent]
+    - 📖 TLDR: We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learning monotonically increases up to a certain time and compute scale, after which it saturates and switches to an extremal value behavior, where growth is driven by generation of novel ideas. Looking into where fresh ideas are generated, we define core diversity metrics that allow us to measure diversity collapse and cluster ideas into identifiable families. Finally, we characterize multiagent acceleration by a tradeoff between computational cost and time and show that compute efficiency and acceleration exhibit a power law scaling with the agent count. In our synthetic model, we find that a tuned single agent is almost always more compute efficient than a multiagent team, while the computational cost of acceleration from parallelization depends on the communication pattern, agent strategy, and the task.
 - [ABRAgent: An Autonomous Battery Research Agent for Evidence-Grounded Design and Physics-Guided Evaluation](http://arxiv.org/abs/2612.05305v1)
     - Yingying Wu, Kaiquan Hu, Bingyu Cao, Zishan Zhao, Changyi Ma, Xuan Song
     - 📅 Date: December 03, 2026

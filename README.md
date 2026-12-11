@@ -28,20 +28,20 @@ This repository tracks the latest research in this rapidly evolving field.
 - [Literature Review](paper_by_topic/paper_literature_review.md) (6 papers)
 - [Machine Learning](paper_by_topic/paper_machine_learning.md) (16 papers)
 - [Misc](paper_by_topic/paper_misc.md) (50 papers)
-- [Multi-Agent](paper_by_topic/paper_multi_agent.md) (15 papers)
+- [Multi-Agent](paper_by_topic/paper_multi_agent.md) (16 papers)
 - [Scientific Discovery](paper_by_topic/paper_scientific_discovery.md) (47 papers)
 
 ###  By Keywords
-- [Agent](paper_by_key/paper_agent.md) (144 papers)
-- [Automation](paper_by_key/paper_automation.md) (144 papers)
+- [Agent](paper_by_key/paper_agent.md) (145 papers)
+- [Automation](paper_by_key/paper_automation.md) (145 papers)
 - [Benchmark](paper_by_key/paper_benchmark.md) (150 papers)
 - [Dataset](paper_by_key/paper_dataset.md) (48 papers)
-- [Discovery](paper_by_key/paper_discovery.md) (98 papers)
-- [Experiment](paper_by_key/paper_experiment.md) (88 papers)
-- [Framework](paper_by_key/paper_framework.md) (186 papers)
+- [Discovery](paper_by_key/paper_discovery.md) (99 papers)
+- [Experiment](paper_by_key/paper_experiment.md) (89 papers)
+- [Framework](paper_by_key/paper_framework.md) (187 papers)
 - [Hypothesis](paper_by_key/paper_hypothesis.md) (64 papers)
-- [Llm](paper_by_key/paper_llm.md) (158 papers)
-- [Multi-Agent](paper_by_key/paper_multi_agent.md) (26 papers)
+- [Llm](paper_by_key/paper_llm.md) (159 papers)
+- [Multi-Agent](paper_by_key/paper_multi_agent.md) (27 papers)
 - [Reasoning](paper_by_key/paper_reasoning.md) (73 papers)
 - [Survey](paper_by_key/paper_survey.md) (48 papers)
 
@@ -69,6 +69,13 @@ This repository tracks the latest research in this rapidly evolving field.
 
 ##  All Papers (Sorted by Date - Most Recent First)
 
+- [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)
+    - Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi, Boris Shigida, et al.
+    - 📅 Date: December 09, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Multi-Agent]
+    - 🔑 Key: [llm], [agent], [automation], [framework], [discovery], [experiment], [multi-agent]
+    - 📖 TLDR: We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learning monotonically increases up to a certain time and compute scale, after which it saturates and switches to an extremal value behavior, where growth is driven by generation of novel ideas. Looking into where fresh ideas are generated, we define core diversity metrics that allow us to measure diversity collapse and cluster ideas into identifiable families. Finally, we characterize multiagent acceleration by a tradeoff between computational cost and time and show that compute efficiency and acceleration exhibit a power law scaling with the agent count. In our synthetic model, we find that a tuned single agent is almost always more compute efficient than a multiagent team, while the computational cost of acceleration from parallelization depends on the communication pattern, agent strategy, and the task.
 - [Copanion: Towards a Trustworthy Autonomous Research Agent](http://arxiv.org/abs/2612.04936v1)
     - Xiaohe Bo, Ruifeng Hu, Jianxun Lian, Haotian Li, Ji Zhu, Hao Liao, et al.
     - 📅 Date: December 03, 2026

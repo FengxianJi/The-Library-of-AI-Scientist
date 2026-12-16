@@ -22,7 +22,7 @@ This repository tracks the latest research in this rapidly evolving field.
 ## Browse Papers by Category
 
 ###  By Research Topic
-- [AI Scientist](paper_by_topic/paper_ai_scientist.md) (54 papers)
+- [AI Scientist](paper_by_topic/paper_ai_scientist.md) (55 papers)
 - [Data Analysis](paper_by_topic/paper_data_analysis.md) (5 papers)
 - [Hypothesis Generation](paper_by_topic/paper_hypothesis_generation.md) (39 papers)
 - [Literature Review](paper_by_topic/paper_literature_review.md) (6 papers)
@@ -32,18 +32,18 @@ This repository tracks the latest research in this rapidly evolving field.
 - [Scientific Discovery](paper_by_topic/paper_scientific_discovery.md) (47 papers)
 
 ###  By Keywords
-- [Agent](paper_by_key/paper_agent.md) (145 papers)
-- [Automation](paper_by_key/paper_automation.md) (145 papers)
-- [Benchmark](paper_by_key/paper_benchmark.md) (150 papers)
+- [Agent](paper_by_key/paper_agent.md) (146 papers)
+- [Automation](paper_by_key/paper_automation.md) (146 papers)
+- [Benchmark](paper_by_key/paper_benchmark.md) (151 papers)
 - [Dataset](paper_by_key/paper_dataset.md) (48 papers)
 - [Discovery](paper_by_key/paper_discovery.md) (99 papers)
-- [Experiment](paper_by_key/paper_experiment.md) (89 papers)
-- [Framework](paper_by_key/paper_framework.md) (187 papers)
+- [Experiment](paper_by_key/paper_experiment.md) (90 papers)
+- [Framework](paper_by_key/paper_framework.md) (188 papers)
 - [Hypothesis](paper_by_key/paper_hypothesis.md) (64 papers)
-- [Llm](paper_by_key/paper_llm.md) (159 papers)
+- [Llm](paper_by_key/paper_llm.md) (160 papers)
 - [Multi-Agent](paper_by_key/paper_multi_agent.md) (27 papers)
 - [Reasoning](paper_by_key/paper_reasoning.md) (73 papers)
-- [Survey](paper_by_key/paper_survey.md) (48 papers)
+- [Survey](paper_by_key/paper_survey.md) (49 papers)
 
 ###  By Top Authors
 - [Youran Sun](paper_by_author/paper_youran_sun.md) (6 papers)
@@ -69,6 +69,13 @@ This repository tracks the latest research in this rapidly evolving field.
 
 ##  All Papers (Sorted by Date - Most Recent First)
 
+- [An AI scientist for verifiable wireless communications research](http://arxiv.org/abs/2612.23943v1)
+    - Yuan Guo, Zixiang Ren, Xianghao Yu, Han Hu, Liang Hong, Jie Xu
+    - 📅 Date: December 15, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [AI Scientist]
+    - 🔑 Key: [llm], [agent], [automation], [framework], [benchmark], [experiment], [survey]
+    - 📖 TLDR: Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. Here we present WiScientist, a wireless AI scientist that autonomously identifies open problems in the literature, conducts studies, and produces manuscripts accompanied by code, numerical data, and verification records. WiScientist supports optimization-based system design and performance analysis using statistical channel models and site-specific ray tracing. It pairs an off-the-shelf large language model coding agent with an independent research harness comprising a research contract and a controller. The contract governs problem identification and formulation, algorithm design, code generation, and tool use, and requires simulation-based validation of all analytical results. The controller enforces the contract, preregisters benchmarks and performance criteria before experimentation, verifies results, and links each reported numerical result to its computation. Across six research topics in sixth-generation (6G) wireless communications, WiScientist completed 40 studies, of which 34 resulted in manuscripts recommended for acceptance by the Stanford Agentic Reviewer. All 40 studies yielded results that were traceable to their underlying computations and reproducible by rerunning the associated code. Without the controller, the same coding agent achieved traceability in 29 of 35 completed studies and reproducibility in 17. Given only research problem statements, the agent achieved traceability in 6 of 40 studies and reproducibility in 24. On a 100-point rubric assessing manuscript quality, traceability, and reproducibility, evaluations by eight language models yielded a mean score of 81.4 for WiScientist, compared with 74.5 for the agent without the controller and 70.2 for the agent given only problem statements.
 - [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)
     - Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi, Boris Shigida, et al.
     - 📅 Date: December 09, 2026

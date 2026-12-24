@@ -3,6 +3,6 @@
 - [Hypothesis Generation](paper_by_topic/paper_hypothesis_generation.md) (39 papers)
 - [Literature Review](paper_by_topic/paper_literature_review.md) (6 papers)
 - [Machine Learning](paper_by_topic/paper_machine_learning.md) (16 papers)
-- [Misc](paper_by_topic/paper_misc.md) (51 papers)
+- [Misc](paper_by_topic/paper_misc.md) (52 papers)
 - [Multi-Agent](paper_by_topic/paper_multi_agent.md) (16 papers)
 - [Scientific Discovery](paper_by_topic/paper_scientific_discovery.md) (47 papers)

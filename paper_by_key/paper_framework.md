@@ -1,6 +1,6 @@
 # Framework Papers
 
-Total: 190 papers
+Total: 191 papers
 
 - [DRA-PULSE: How Writer Inputs Redirect Persona Attribution in a Deep Research Agent](http://arxiv.org/abs/2612.38410v1)
     - Hyeonseo Jang
@@ -9,6 +9,13 @@ Total: 190 papers
     - 💻 Topic: [Misc]
     - 🔑 Key: [llm], [agent], [framework]
     - 📖 TLDR: A deep research agent can use the same planning brief twice, first to guide its search and later to instruct the writer. We examine the second use across 60 task-profile pairs from 20 PDR-Bench tasks. Keeping the notes and user message fixed, we regenerate reports with the original brief, no brief, or another user's brief. The default prompt gives the brief priority. Two language models judge which of three profiles each report best fits. With alternatives chosen separately for each source, Solar Pro 4 and GPT-5.4-nano each identify the original user in 49 of 60 controls. Omitting the brief leaves 46 and 49 matches, respectively. Substituting another user's brief leaves 26 and 28. To track where attribution moves, we offer the same three profiles for each task. Each matcher initially identifies the original user in 46 of 60 pairs and switches away in 34 of those 46. Solar Pro 4 selects the user behind the replacement brief in 31 of the 34 cases and GPT-5.4-nano in 32. With both brief and profile withheld, adding notes raises source accuracy by 30 and 20 percentage points, respectively, under a common candidate list and order per task. In this pipeline, omission alone understates how strongly a conflicting brief can redirect the apparent audience of a report.
+- [Safe Automated Research](http://arxiv.org/abs/2612.39815v1)
+    - Akbir Khan
+    - 📅 Date: December 23, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Multi-Agent]
+    - 🔑 Key: [agent], [automation], [framework], [reasoning], [multi-agent]
+    - 📖 TLDR: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.
 - [Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule](http://arxiv.org/abs/2612.36359v1)
     - Brian Jalaian, Venkat R. Dasari
     - 📅 Date: December 22, 2026

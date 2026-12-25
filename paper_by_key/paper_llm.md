@@ -1,7 +1,14 @@
 # Llm Papers
 
-Total: 162 papers
+Total: 163 papers
 
+- [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](http://arxiv.org/abs/2612.40791v1)
+    - Ren Iwayama, Yuki Ikarashi, Naoki Kurokawa, James N. Hilfiker, Takuya Matsui, Hitoshi Sai, et al.
+    - 📅 Date: December 24, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [AI Scientist]
+    - 🔑 Key: [llm], [automation], [experiment]
+    - 📖 TLDR: One of the hardest inverse problems in experimental science arises in spectroscopic ellipsometry, where analysis relies on time-consuming nonlinear regression guided by expert experience. Here we report a fully autonomous, closed-loop AI scientist that solves this inverse problem using an experience database to optimize measurement conditions, optical models and inversion tools, guided by a four-dimensional oracle in digital-twin space. The oracle evaluates every option against ground truth, rarely available experimentally. A 186-dimensional vector derived from sample analysis retrieves analogous twins, from which a large language model (LLM) makes scientific decisions. Powered by one million twins with over 100 million oracle verdicts and a state-of-the-art LLM, the AI scientist achieved expert-level pass rates on 118 real samples without prior information, halving analysis time and outperforming less experienced human analysts. The ability to solve a forward problem can thus be transformed, through large-scale experience, into the ability to solve its inverse.
 - [DRA-PULSE: How Writer Inputs Redirect Persona Attribution in a Deep Research Agent](http://arxiv.org/abs/2612.38410v1)
     - Hyeonseo Jang
     - 📅 Date: December 23, 2026

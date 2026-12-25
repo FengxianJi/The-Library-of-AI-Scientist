@@ -22,27 +22,27 @@ This repository tracks the latest research in this rapidly evolving field.
 ## Browse Papers by Category
 
 ###  By Research Topic
-- [AI Scientist](paper_by_topic/paper_ai_scientist.md) (55 papers)
+- [AI Scientist](paper_by_topic/paper_ai_scientist.md) (56 papers)
 - [Data Analysis](paper_by_topic/paper_data_analysis.md) (5 papers)
 - [Hypothesis Generation](paper_by_topic/paper_hypothesis_generation.md) (39 papers)
 - [Literature Review](paper_by_topic/paper_literature_review.md) (6 papers)
 - [Machine Learning](paper_by_topic/paper_machine_learning.md) (16 papers)
 - [Misc](paper_by_topic/paper_misc.md) (52 papers)
-- [Multi-Agent](paper_by_topic/paper_multi_agent.md) (16 papers)
+- [Multi-Agent](paper_by_topic/paper_multi_agent.md) (17 papers)
 - [Scientific Discovery](paper_by_topic/paper_scientific_discovery.md) (47 papers)
 
 ###  By Keywords
-- [Agent](paper_by_key/paper_agent.md) (148 papers)
-- [Automation](paper_by_key/paper_automation.md) (147 papers)
+- [Agent](paper_by_key/paper_agent.md) (149 papers)
+- [Automation](paper_by_key/paper_automation.md) (149 papers)
 - [Benchmark](paper_by_key/paper_benchmark.md) (151 papers)
 - [Dataset](paper_by_key/paper_dataset.md) (48 papers)
 - [Discovery](paper_by_key/paper_discovery.md) (99 papers)
-- [Experiment](paper_by_key/paper_experiment.md) (90 papers)
-- [Framework](paper_by_key/paper_framework.md) (190 papers)
+- [Experiment](paper_by_key/paper_experiment.md) (91 papers)
+- [Framework](paper_by_key/paper_framework.md) (191 papers)
 - [Hypothesis](paper_by_key/paper_hypothesis.md) (64 papers)
-- [Llm](paper_by_key/paper_llm.md) (162 papers)
-- [Multi-Agent](paper_by_key/paper_multi_agent.md) (27 papers)
-- [Reasoning](paper_by_key/paper_reasoning.md) (73 papers)
+- [Llm](paper_by_key/paper_llm.md) (163 papers)
+- [Multi-Agent](paper_by_key/paper_multi_agent.md) (28 papers)
+- [Reasoning](paper_by_key/paper_reasoning.md) (74 papers)
 - [Survey](paper_by_key/paper_survey.md) (49 papers)
 
 ###  By Top Authors
@@ -69,6 +69,13 @@ This repository tracks the latest research in this rapidly evolving field.
 
 ##  All Papers (Sorted by Date - Most Recent First)
 
+- [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](http://arxiv.org/abs/2612.40791v1)
+    - Ren Iwayama, Yuki Ikarashi, Naoki Kurokawa, James N. Hilfiker, Takuya Matsui, Hitoshi Sai, et al.
+    - 📅 Date: December 24, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [AI Scientist]
+    - 🔑 Key: [llm], [automation], [experiment]
+    - 📖 TLDR: One of the hardest inverse problems in experimental science arises in spectroscopic ellipsometry, where analysis relies on time-consuming nonlinear regression guided by expert experience. Here we report a fully autonomous, closed-loop AI scientist that solves this inverse problem using an experience database to optimize measurement conditions, optical models and inversion tools, guided by a four-dimensional oracle in digital-twin space. The oracle evaluates every option against ground truth, rarely available experimentally. A 186-dimensional vector derived from sample analysis retrieves analogous twins, from which a large language model (LLM) makes scientific decisions. Powered by one million twins with over 100 million oracle verdicts and a state-of-the-art LLM, the AI scientist achieved expert-level pass rates on 118 real samples without prior information, halving analysis time and outperforming less experienced human analysts. The ability to solve a forward problem can thus be transformed, through large-scale experience, into the ability to solve its inverse.
 - [DRA-PULSE: How Writer Inputs Redirect Persona Attribution in a Deep Research Agent](http://arxiv.org/abs/2612.38410v1)
     - Hyeonseo Jang
     - 📅 Date: December 23, 2026
@@ -76,6 +83,13 @@ This repository tracks the latest research in this rapidly evolving field.
     - 💻 Topic: [Misc]
     - 🔑 Key: [llm], [agent], [framework]
     - 📖 TLDR: A deep research agent can use the same planning brief twice, first to guide its search and later to instruct the writer. We examine the second use across 60 task-profile pairs from 20 PDR-Bench tasks. Keeping the notes and user message fixed, we regenerate reports with the original brief, no brief, or another user's brief. The default prompt gives the brief priority. Two language models judge which of three profiles each report best fits. With alternatives chosen separately for each source, Solar Pro 4 and GPT-5.4-nano each identify the original user in 49 of 60 controls. Omitting the brief leaves 46 and 49 matches, respectively. Substituting another user's brief leaves 26 and 28. To track where attribution moves, we offer the same three profiles for each task. Each matcher initially identifies the original user in 46 of 60 pairs and switches away in 34 of those 46. Solar Pro 4 selects the user behind the replacement brief in 31 of the 34 cases and GPT-5.4-nano in 32. With both brief and profile withheld, adding notes raises source accuracy by 30 and 20 percentage points, respectively, under a common candidate list and order per task. In this pipeline, omission alone understates how strongly a conflicting brief can redirect the apparent audience of a report.
+- [Safe Automated Research](http://arxiv.org/abs/2612.39815v1)
+    - Akbir Khan
+    - 📅 Date: December 23, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Multi-Agent]
+    - 🔑 Key: [agent], [automation], [framework], [reasoning], [multi-agent]
+    - 📖 TLDR: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.
 - [Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule](http://arxiv.org/abs/2612.36359v1)
     - Brian Jalaian, Venkat R. Dasari
     - 📅 Date: December 22, 2026

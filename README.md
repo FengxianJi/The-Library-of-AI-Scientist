@@ -29,18 +29,18 @@ This repository tracks the latest research in this rapidly evolving field.
 - [Machine Learning](paper_by_topic/paper_machine_learning.md) (16 papers)
 - [Misc](paper_by_topic/paper_misc.md) (52 papers)
 - [Multi-Agent](paper_by_topic/paper_multi_agent.md) (17 papers)
-- [Scientific Discovery](paper_by_topic/paper_scientific_discovery.md) (47 papers)
+- [Scientific Discovery](paper_by_topic/paper_scientific_discovery.md) (48 papers)
 
 ###  By Keywords
-- [Agent](paper_by_key/paper_agent.md) (149 papers)
-- [Automation](paper_by_key/paper_automation.md) (149 papers)
+- [Agent](paper_by_key/paper_agent.md) (150 papers)
+- [Automation](paper_by_key/paper_automation.md) (150 papers)
 - [Benchmark](paper_by_key/paper_benchmark.md) (151 papers)
 - [Dataset](paper_by_key/paper_dataset.md) (48 papers)
-- [Discovery](paper_by_key/paper_discovery.md) (99 papers)
-- [Experiment](paper_by_key/paper_experiment.md) (91 papers)
-- [Framework](paper_by_key/paper_framework.md) (191 papers)
-- [Hypothesis](paper_by_key/paper_hypothesis.md) (64 papers)
-- [Llm](paper_by_key/paper_llm.md) (163 papers)
+- [Discovery](paper_by_key/paper_discovery.md) (100 papers)
+- [Experiment](paper_by_key/paper_experiment.md) (92 papers)
+- [Framework](paper_by_key/paper_framework.md) (192 papers)
+- [Hypothesis](paper_by_key/paper_hypothesis.md) (65 papers)
+- [Llm](paper_by_key/paper_llm.md) (164 papers)
 - [Multi-Agent](paper_by_key/paper_multi_agent.md) (28 papers)
 - [Reasoning](paper_by_key/paper_reasoning.md) (74 papers)
 - [Survey](paper_by_key/paper_survey.md) (49 papers)
@@ -56,6 +56,9 @@ This repository tracks the latest research in this rapidly evolving field.
 - [Shuo Ren](paper_by_author/paper_shuo_ren.md) (3 papers)
 - [Jiajun Zhang](paper_by_author/paper_jiajun_zhang.md) (3 papers)
 - [Tianshi Zheng](paper_by_author/paper_tianshi_zheng.md) (3 papers)
+- [Jie Xu](paper_by_author/paper_jie_xu.md) (2 papers)
+- [Zixiang Ren](paper_by_author/paper_zixiang_ren.md) (2 papers)
+- [Yuan Guo](paper_by_author/paper_yuan_guo.md) (2 papers)
 - [Xuying Ning](paper_by_author/paper_xuying_ning.md) (2 papers)
 - [Junjie Wang](paper_by_author/paper_junjie_wang.md) (2 papers)
 - [Jiefeng Chen](paper_by_author/paper_jiefeng_chen.md) (2 papers)
@@ -63,12 +66,16 @@ This repository tracks the latest research in this rapidly evolving field.
 - [Rui Meng](paper_by_author/paper_rui_meng.md) (2 papers)
 - [Chun-Liang Li](paper_by_author/paper_chun_liang_li.md) (2 papers)
 - [Yue Huang](paper_by_author/paper_yue_huang.md) (2 papers)
-- [Jintian Zhang](paper_by_author/paper_jintian_zhang.md) (2 papers)
-- [Dingjie Song](paper_by_author/paper_dingjie_song.md) (2 papers)
-- [Zhenjiang Ren](paper_by_author/paper_zhenjiang_ren.md) (2 papers)
 
 ##  All Papers (Sorted by Date - Most Recent First)
 
+- [Wireless AI for Science: Toward a New Paradigm for Wireless Research](http://arxiv.org/abs/2612.46209v1)
+    - Jie Xu, Zixiang Ren, Yuan Guo, Rui Zhang
+    - 📅 Date: December 29, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Scientific Discovery]
+    - 🔑 Key: [llm], [agent], [automation], [framework], [discovery], [experiment], [hypothesis]
+    - 📖 TLDR: Artificial intelligence (AI) for science (AI4Science) has recently achieved great success in mathematics, physics, chemistry, biology, and materials science, in which large language model (LLM) agents have been progressively exploited for tasks ranging from literature search and hypothesis formulation to autonomous experimentation. These advances bring new opportunities for wireless research and motivate a new paradigm termed Wireless AI4Science, which comprises two complementary directions. The first direction is Science of Wireless Systems, in which wireless systems are the subject of scientific inquiry and LLM agents are exploited to propose hypotheses, prove theorems, and design and execute experiments in areas such as channel modeling, information theory, signal processing, and hardware design. The second direction is Science through Wireless Systems, in which wireless systems serve as instruments of scientific discovery and LLM agents exploit the distributed sensing and edge computing capabilities of wireless networks to conduct experiments in the physical world. This article introduces the basics of Wireless AI4Science and the roles of LLM agents, discusses the above two directions with representative examples, and points out open challenges for future research.
 - [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](http://arxiv.org/abs/2612.40791v1)
     - Ren Iwayama, Yuki Ikarashi, Naoki Kurokawa, James N. Hilfiker, Takuya Matsui, Hitoshi Sai, et al.
     - 📅 Date: December 24, 2026

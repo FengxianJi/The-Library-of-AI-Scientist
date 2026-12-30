@@ -1,7 +1,14 @@
 # Agent Papers
 
-Total: 149 papers
+Total: 150 papers
 
+- [Wireless AI for Science: Toward a New Paradigm for Wireless Research](http://arxiv.org/abs/2612.46209v1)
+    - Jie Xu, Zixiang Ren, Yuan Guo, Rui Zhang
+    - 📅 Date: December 29, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Scientific Discovery]
+    - 🔑 Key: [llm], [agent], [automation], [framework], [discovery], [experiment], [hypothesis]
+    - 📖 TLDR: Artificial intelligence (AI) for science (AI4Science) has recently achieved great success in mathematics, physics, chemistry, biology, and materials science, in which large language model (LLM) agents have been progressively exploited for tasks ranging from literature search and hypothesis formulation to autonomous experimentation. These advances bring new opportunities for wireless research and motivate a new paradigm termed Wireless AI4Science, which comprises two complementary directions. The first direction is Science of Wireless Systems, in which wireless systems are the subject of scientific inquiry and LLM agents are exploited to propose hypotheses, prove theorems, and design and execute experiments in areas such as channel modeling, information theory, signal processing, and hardware design. The second direction is Science through Wireless Systems, in which wireless systems serve as instruments of scientific discovery and LLM agents exploit the distributed sensing and edge computing capabilities of wireless networks to conduct experiments in the physical world. This article introduces the basics of Wireless AI4Science and the roles of LLM agents, discusses the above two directions with representative examples, and points out open challenges for future research.
 - [DRA-PULSE: How Writer Inputs Redirect Persona Attribution in a Deep Research Agent](http://arxiv.org/abs/2612.38410v1)
     - Hyeonseo Jang
     - 📅 Date: December 23, 2026

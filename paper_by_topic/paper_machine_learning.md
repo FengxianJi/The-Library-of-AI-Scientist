@@ -1,7 +1,14 @@
 # Machine Learning Papers
 
-Total: 16 papers
+Total: 17 papers
 
+- [ReThink: Hierarchical Recurrent Thinking for Autonomous Research](http://arxiv.org/abs/2612.50127v1)
+    - Ming Yu, Zhicheng Zhang, Mingfu Liang, Xinyu Gu, Wenjie Lou, Yuqiang Li, et al.
+    - 📅 Date: December 31, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Machine Learning]
+    - 🔑 Key: [llm], [agent], [automation], [framework], [experiment], [hypothesis], [reasoning]
+    - 📖 TLDR: AI-for-AI (AI4AI) systems increasingly automate model development and research decisions, yet remain largely confined to local optimization rather than fundamental methodological innovation. We attribute this limitation to two key challenges: unstructured idea generation, which hinders agents from systematically inheriting and recombining prior research insights, and inadequate reward attribution, which makes it difficult to identify and refine the decisions responsible for experimental outcomes. To address these challenges, we introduce ReThink, a hierarchical recurrent thinking framework for autonomous research that organizes research decisions into structured trajectories spanning five levels of abstraction: Direction, Question, Hypothesis, Mechanism, and Technique. Inspired by recurrent neural networks, ReThink instantiates each level as a Recurrent Thinking Unit (RTU) equipped with forward reasoning and backward attribution. To balance exploration and exploitation, ReThink introduces utility-guided data sampling to selectively retain and reuse informative research decisions. Experiments across multiple LLM backbones demonstrate that ReThink achieves the highest average normalized score on AI4AI-Bench, with faster research progress, higher peak performance, and competitive results on real-world scientific tasks.
 - [ABRAgent: An Autonomous Battery Research Agent for Evidence-Grounded Design and Physics-Guided Evaluation](http://arxiv.org/abs/2612.05305v1)
     - Yingying Wu, Kaiquan Hu, Bingyu Cao, Zishan Zhao, Changyi Ma, Xuan Song
     - 📅 Date: December 03, 2026

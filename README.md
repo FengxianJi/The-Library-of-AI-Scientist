@@ -26,23 +26,23 @@ This repository tracks the latest research in this rapidly evolving field.
 - [Data Analysis](paper_by_topic/paper_data_analysis.md) (5 papers)
 - [Hypothesis Generation](paper_by_topic/paper_hypothesis_generation.md) (39 papers)
 - [Literature Review](paper_by_topic/paper_literature_review.md) (6 papers)
-- [Machine Learning](paper_by_topic/paper_machine_learning.md) (16 papers)
+- [Machine Learning](paper_by_topic/paper_machine_learning.md) (17 papers)
 - [Misc](paper_by_topic/paper_misc.md) (52 papers)
 - [Multi-Agent](paper_by_topic/paper_multi_agent.md) (17 papers)
 - [Scientific Discovery](paper_by_topic/paper_scientific_discovery.md) (48 papers)
 
 ###  By Keywords
-- [Agent](paper_by_key/paper_agent.md) (150 papers)
-- [Automation](paper_by_key/paper_automation.md) (150 papers)
+- [Agent](paper_by_key/paper_agent.md) (151 papers)
+- [Automation](paper_by_key/paper_automation.md) (151 papers)
 - [Benchmark](paper_by_key/paper_benchmark.md) (151 papers)
 - [Dataset](paper_by_key/paper_dataset.md) (48 papers)
 - [Discovery](paper_by_key/paper_discovery.md) (100 papers)
-- [Experiment](paper_by_key/paper_experiment.md) (92 papers)
-- [Framework](paper_by_key/paper_framework.md) (192 papers)
-- [Hypothesis](paper_by_key/paper_hypothesis.md) (65 papers)
-- [Llm](paper_by_key/paper_llm.md) (164 papers)
+- [Experiment](paper_by_key/paper_experiment.md) (93 papers)
+- [Framework](paper_by_key/paper_framework.md) (193 papers)
+- [Hypothesis](paper_by_key/paper_hypothesis.md) (66 papers)
+- [Llm](paper_by_key/paper_llm.md) (165 papers)
 - [Multi-Agent](paper_by_key/paper_multi_agent.md) (28 papers)
-- [Reasoning](paper_by_key/paper_reasoning.md) (74 papers)
+- [Reasoning](paper_by_key/paper_reasoning.md) (75 papers)
 - [Survey](paper_by_key/paper_survey.md) (49 papers)
 
 ###  By Top Authors
@@ -52,10 +52,12 @@ This repository tracks the latest research in this rapidly evolving field.
 - [Zonglin Yang](paper_by_author/paper_zonglin_yang.md) (5 papers)
 - [Chugang Yi](paper_by_author/paper_chugang_yi.md) (4 papers)
 - [Kejia Zhang](paper_by_author/paper_kejia_zhang.md) (4 papers)
+- [Yuqiang Li](paper_by_author/paper_yuqiang_li.md) (3 papers)
 - [Haizhao Yang](paper_by_author/paper_haizhao_yang.md) (3 papers)
 - [Shuo Ren](paper_by_author/paper_shuo_ren.md) (3 papers)
 - [Jiajun Zhang](paper_by_author/paper_jiajun_zhang.md) (3 papers)
 - [Tianshi Zheng](paper_by_author/paper_tianshi_zheng.md) (3 papers)
+- [Wenjie Lou](paper_by_author/paper_wenjie_lou.md) (2 papers)
 - [Jie Xu](paper_by_author/paper_jie_xu.md) (2 papers)
 - [Zixiang Ren](paper_by_author/paper_zixiang_ren.md) (2 papers)
 - [Yuan Guo](paper_by_author/paper_yuan_guo.md) (2 papers)
@@ -64,11 +66,16 @@ This repository tracks the latest research in this rapidly evolving field.
 - [Jiefeng Chen](paper_by_author/paper_jiefeng_chen.md) (2 papers)
 - [Mihir Parmar](paper_by_author/paper_mihir_parmar.md) (2 papers)
 - [Rui Meng](paper_by_author/paper_rui_meng.md) (2 papers)
-- [Chun-Liang Li](paper_by_author/paper_chun_liang_li.md) (2 papers)
-- [Yue Huang](paper_by_author/paper_yue_huang.md) (2 papers)
 
 ##  All Papers (Sorted by Date - Most Recent First)
 
+- [ReThink: Hierarchical Recurrent Thinking for Autonomous Research](http://arxiv.org/abs/2612.50127v1)
+    - Ming Yu, Zhicheng Zhang, Mingfu Liang, Xinyu Gu, Wenjie Lou, Yuqiang Li, et al.
+    - 📅 Date: December 31, 2026
+    - 📑 Publisher: arXiv
+    - 💻 Topic: [Machine Learning]
+    - 🔑 Key: [llm], [agent], [automation], [framework], [experiment], [hypothesis], [reasoning]
+    - 📖 TLDR: AI-for-AI (AI4AI) systems increasingly automate model development and research decisions, yet remain largely confined to local optimization rather than fundamental methodological innovation. We attribute this limitation to two key challenges: unstructured idea generation, which hinders agents from systematically inheriting and recombining prior research insights, and inadequate reward attribution, which makes it difficult to identify and refine the decisions responsible for experimental outcomes. To address these challenges, we introduce ReThink, a hierarchical recurrent thinking framework for autonomous research that organizes research decisions into structured trajectories spanning five levels of abstraction: Direction, Question, Hypothesis, Mechanism, and Technique. Inspired by recurrent neural networks, ReThink instantiates each level as a Recurrent Thinking Unit (RTU) equipped with forward reasoning and backward attribution. To balance exploration and exploitation, ReThink introduces utility-guided data sampling to selectively retain and reuse informative research decisions. Experiments across multiple LLM backbones demonstrate that ReThink achieves the highest average normalized score on AI4AI-Bench, with faster research progress, higher peak performance, and competitive results on real-world scientific tasks.
 - [Wireless AI for Science: Toward a New Paradigm for Wireless Research](http://arxiv.org/abs/2612.46209v1)
     - Jie Xu, Zixiang Ren, Yuan Guo, Rui Zhang
     - 📅 Date: December 29, 2026
